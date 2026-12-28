@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-28T22:36:10.013Z",
-  "finishedAt": "2026-12-28T22:36:10.033Z",
+  "startedAt": "2026-12-28T22:40:57.702Z",
+  "finishedAt": "2026-12-28T22:40:57.720Z",
   "loaded": [
     "wiki-devoluciones",
     "wiki-atencion-cliente",
@@ -21,6 +21,13 @@
     {
       "id": "drive-devoluciones",
       "duplicateOf": "wiki-devoluciones"
+    }
+  ],
+  "nearDuplicates": [
+    {
+      "a": "wiki-vacaciones",
+      "b": "drive-vacaciones-copia",
+      "similarity": 0.934640522875817
     }
   ]
 }

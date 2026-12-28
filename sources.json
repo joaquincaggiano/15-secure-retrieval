@@ -1,0 +1,122 @@
+[
+  {
+    "id": "wiki-devoluciones",
+    "path": "sources/wiki/politica-devoluciones.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "drive-devoluciones",
+    "path": "sources/drive/politica-devoluciones.md",
+    "origin": "drive",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "wiki-atencion-cliente",
+    "path": "sources/wiki/manual-atencion-cliente.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "drive-calidad-proveedores",
+    "path": "sources/drive/manual-calidad-proveedores.md",
+    "origin": "drive",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "wiki-envios",
+    "path": "sources/wiki/politica-envios.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "wiki-guia-creatina",
+    "path": "sources/wiki/guia-creatina.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "wiki-vitalcore-club",
+    "path": "sources/wiki/vitalcore-club.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "wiki-guia-incorporacion",
+    "path": "sources/wiki/guia-incorporacion.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "wiki-vacaciones",
+    "path": "sources/wiki/politica-vacaciones.md",
+    "origin": "wiki",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "drive-vacaciones-copia",
+    "path": "sources/drive/politica-vacaciones-copia.md",
+    "origin": "drive",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "drive-bandas-salariales",
+    "path": "sources/drive/bandas-salariales.md",
+    "origin": "drive",
+    "allowedGroups": [
+      "executives"
+    ]
+  },
+  {
+    "id": "TCK-1001",
+    "path": "sources/tickets.json",
+    "origin": "tickets",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "TCK-1002",
+    "path": "sources/tickets.json",
+    "origin": "tickets",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "TCK-1003",
+    "path": "sources/tickets.json",
+    "origin": "tickets",
+    "allowedGroups": [
+      "employees"
+    ]
+  },
+  {
+    "id": "TCK-1004",
+    "path": "sources/tickets.json",
+    "origin": "tickets",
+    "allowedGroups": [
+      "employees"
+    ]
+  }
+]

@@ -1,9 +1,10 @@
-import { readFile } from "node:fs/promises";
-import { upsertDocument } from "./db/canonical-documents.js";
+import { readFile, writeFile } from "node:fs/promises";
+import { findDuplicate, upsertDocument } from "./db/canonical-documents.js";
 import { initSchema, pool } from "./db/client.js";
 import { readSource } from "./helpers/read-source.js";
 import { saveBronze } from "./helpers/save-bronze.js";
 import { toCanonicalDocument } from "./helpers/to-canonical-document.js";
+import type { IngestReport } from "./types/report.js";
 import type { Source } from "./types/source.js";
 
 async function main() {
@@ -13,13 +14,32 @@ async function main() {
       await readFile("sources.json", "utf-8"),
     );
 
+    const report: IngestReport = {
+      startedAt: new Date().toISOString(),
+      finishedAt: "",
+      loaded: [],
+      ignored: [],
+    };
+
+    // En orden y de uno en uno: de dos duplicados se queda el primero
     for (const source of sources) {
       const raw = await readSource(source);
       await saveBronze(source.id, raw);
-      await upsertDocument(toCanonicalDocument(source, raw));
+      const document = toCanonicalDocument(source, raw);
+
+      const duplicateOf = await findDuplicate(document);
+      if (duplicateOf) {
+        report.ignored.push({ id: document.id, duplicateOf });
+        continue;
+      }
+
+      await upsertDocument(document);
+      report.loaded.push(document.id);
     }
 
-    console.log(`Documentos cargados: ${sources.length}`);
+    report.finishedAt = new Date().toISOString();
+    await writeFile("informe.json", `${JSON.stringify(report, null, 2)}\n`);
+    console.log(report);
   } finally {
     await pool.end();
   }

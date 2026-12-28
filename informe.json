@@ -1,0 +1,26 @@
+{
+  "startedAt": "2026-12-28T22:36:10.013Z",
+  "finishedAt": "2026-12-28T22:36:10.033Z",
+  "loaded": [
+    "wiki-devoluciones",
+    "wiki-atencion-cliente",
+    "drive-calidad-proveedores",
+    "wiki-envios",
+    "wiki-guia-creatina",
+    "wiki-vitalcore-club",
+    "wiki-guia-incorporacion",
+    "wiki-vacaciones",
+    "drive-vacaciones-copia",
+    "drive-bandas-salariales",
+    "TCK-1001",
+    "TCK-1002",
+    "TCK-1003",
+    "TCK-1004"
+  ],
+  "ignored": [
+    {
+      "id": "drive-devoluciones",
+      "duplicateOf": "wiki-devoluciones"
+    }
+  ]
+}

@@ -6,3 +6,6 @@ CREATE TABLE IF NOT EXISTS canonical_documents (
   updated_at     TIMESTAMPTZ NOT NULL,
   allowed_groups TEXT[] NOT NULL
 );
+
+
+ALTER TABLE canonical_documents ADD COLUMN IF NOT EXISTS fingerprint TEXT;

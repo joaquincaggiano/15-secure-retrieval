@@ -1,5 +1,7 @@
 import type { CanonicalDocument } from "../types/canonical-document.js";
 import type { RawData, Source } from "../types/source.js";
+import { fingerprint } from "./fingerprint.js";
+import { normalizeText } from "./normalize-text.js";
 import type { Ticket } from "./read-source.js";
 
 function fromMarkdown(source: Source, markdown: string) {
@@ -24,10 +26,11 @@ export function toCanonicalDocument(
   source: Source,
   raw: RawData,
 ): CanonicalDocument {
-  const { title, text } =
+  const { title, text: rawText } =
     source.origin === "tickets"
       ? fromTicket(raw.content)
       : fromMarkdown(source, raw.content);
+  const text = normalizeText(rawText);
 
   return {
     id: source.id,
@@ -36,5 +39,6 @@ export function toCanonicalDocument(
     text,
     updatedAt: raw.updatedAt,
     allowedGroups: source.allowedGroups,
+    fingerprint: fingerprint(text),
   };
 }

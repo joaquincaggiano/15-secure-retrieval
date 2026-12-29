@@ -14,7 +14,8 @@
   "scripts": {
     "ingest": "tsx src/app.ts",
     "typecheck": "tsc --noEmit",
-    "search": "tsx src/scripts/search.ts"
+    "search": "tsx src/scripts/search.ts",
+    "permissions": "tsx src/scripts/permissions.ts"
   },
   "keywords": [],
   "author": "",

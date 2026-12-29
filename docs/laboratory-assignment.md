@@ -29,7 +29,7 @@ Crear un `.env`:
 ```env
 OPENAI_API_KEY=<tu clave del curso>
 OPENAI_BASE_URL=https://ai.commitacademy.io/v1
-MODELO_EMBEDDING=embed
+MODEL_EMBEDDING=embed
 DATABASE_URL=postgresql://rag:rag@localhost:5433/rag
 ```
 

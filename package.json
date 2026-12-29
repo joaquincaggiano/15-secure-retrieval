@@ -13,7 +13,8 @@
   },
   "scripts": {
     "ingest": "tsx src/app.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "search": "tsx src/scripts/search.ts"
   },
   "keywords": [],
   "author": "",

@@ -1,10 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { findDuplicate, upsertDocument } from "./db/canonical-documents.js";
+import { findDuplicate } from "./db/canonical-documents.js";
 import { initSchema, pool } from "./db/client.js";
-import { indexDocument } from "./helpers/index-document.js";
 import { findNearDuplicates } from "./helpers/near-duplicates.js";
 import { readSource } from "./helpers/read-source.js";
 import { saveBronze } from "./helpers/save-bronze.js";
+import { saveDocument } from "./helpers/save-document.js";
 import { toCanonicalDocument } from "./helpers/to-canonical-document.js";
 import type { CanonicalDocument } from "./types/canonical-document.js";
 import type { IngestReport } from "./types/report.js";
@@ -39,8 +39,7 @@ async function main() {
         continue;
       }
 
-      await upsertDocument(document);
-      newChunks += await indexDocument(document);
+      newChunks += await saveDocument(document);
       report.loaded.push(document.id);
       loadedDocuments.push(document);
     }
